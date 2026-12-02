@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+
+.tectonic-cache/
+report-render/
+report.log
+.localdeps/
+/report.pdf
+/report.tex
