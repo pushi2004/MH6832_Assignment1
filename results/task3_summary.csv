@@ -1,0 +1,15 @@
+section,policy,episodes,optimality_gap,greedy_stock_at_x0,low_exit_fraction,high_exit_fraction,mean_weeks_to_exit
+learning_curve,Exploring starts,100,3.758601726585722,2,,,
+learning_curve,Exploring starts,1000,0.7149221019263408,2,,,
+learning_curve,Exploring starts,5000,0.8939267754599882,7,,,
+learning_curve,Exploring starts,20000,0.6083520485835976,7,,,
+learning_curve,Epsilon greedy (0.10),100,3.5071594370284522,2,,,
+learning_curve,Epsilon greedy (0.10),1000,1.438347231715582,7,,,
+learning_curve,Epsilon greedy (0.10),5000,0.6153854286453537,5,,,
+learning_curve,Epsilon greedy (0.10),20000,0.4169603770540995,1,,,
+learning_curve,Epsilon greedy (0.30),100,1.8175401623181564,2,,,
+learning_curve,Epsilon greedy (0.30),1000,1.4771077422887942,8,,,
+learning_curve,Epsilon greedy (0.30),5000,0.8855011781265603,5,,,
+learning_curve,Epsilon greedy (0.30),20000,0.8216876833483404,5,,,
+fresh_exit_test,Greedy after exploring starts,5000,,7,0.0754,0.9246,204.47
+fresh_exit_test,Epsilon-greedy (0.10),5000,,1,0.4414,0.5586,312.9276
